@@ -79,7 +79,6 @@ public class ParkingLot implements Reportable {
         StringBuilder sb = new StringBuilder();
         System.out.println("==================================");
         sb.append(String.format("%-12s %-12s %s%n", "PLATE", "TYPE", "ENTRY TIME"));
-        System.out.println("==================================");
         int cars = 0, motorcycles = 0, trucks = 0;
         for (ParkingTicket t : activeTickets) {
             Vehicle v = t.getVehicle();
